@@ -18,6 +18,7 @@ Welcome to the hubs-ops wiki!
 # Deploying changes
 
 * Put your name in the topic of #mr-push on Slack
+* Message the #mr-push channel with a summary of what your changes do
 * Land the PR, and check out the new master branch of this repo
 * Run `grunt-local apply ret prod` to get the Terraform plan of what will happen when your changes are applied
 * Stare hard at the plan to make sure it's composed of the changes that you wanted and none that you didn't
