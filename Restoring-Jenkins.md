@@ -1,5 +1,7 @@
 ```
 as root
+# for now, you ened to run habitat 0.59 due to a regression in switches
+# curl -L "https://api.bintray.com/content/habitat/stable/linux/x86_64/hab-0.59.0-20180712155441-x86_64-linux.tar.gz?bt_package=hab-x86_64-linux" | tar xv
 /usr/bin/hab svc load mozillareality/jenkins-war --strategy at-once --url https://bldr.habitat.sh --channel stable
 
 apt install python3-pip 
@@ -19,5 +21,4 @@ hab svc start mozillareality/jenkins-war
 
 # - move key files for mozillareality out of /hab/cache/keys
 # - pipe each of them into hab origin key import
-# - run hab setup as root and set the origin to mozillareality
 ```
