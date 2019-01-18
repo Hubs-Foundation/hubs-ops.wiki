@@ -1,5 +1,6 @@
 ```
-sudo /usr/bin/hab svc load mozillareality/jenkins-war --strategy at-once --url https://bldr.habitat.sh --channel stable
+as root
+/usr/bin/hab svc load mozillareality/jenkins-war --strategy at-once --url https://bldr.habitat.sh --channel stable
 
 apt install python3-pip 
 pip3 install boto3
