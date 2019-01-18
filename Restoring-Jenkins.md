@@ -16,4 +16,9 @@ rm -rf /hab/svc/jenkins-war/data
 mv /var/lib/jenkins /hab/svc/jenkins-war/data
 chown -R hab:hab /hab/svc/jenkins-war/data
 hab svc start mozillareality/jenkins-war
+
+# last time I ran this, I needed to:
+# - move key files for mozillareality out of /hab/cache/keys
+# - pipe each of them into hab origin key import
+# - run hab setup as root and set the origin to mozillareality
 ```
