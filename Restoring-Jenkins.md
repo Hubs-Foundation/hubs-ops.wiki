@@ -17,11 +17,16 @@ vim /hab/cache/keys/mozillareality-github.token
 
 cd /hab/pkgs/mozillareality/jenkins-war/<path>
 mkdir -p /var/lib/jenkins
+
+# Get <bucket> and <latest-backup> from the AWS S3 management console
 python3 bin/backup-s3 --bucket <bucket> --bucket-region us-west-1 \
   --bucket-prefix ci/jenkins-backups restore <latest-backup>
+
 hab svc stop mozillareality/jenkins-war
+
 rm -rf /hab/svc/jenkins-war/data
 mv /var/lib/jenkins /hab/svc/jenkins-war/data
 chown -R hab:hab /hab/svc/jenkins-war/data
+
 hab svc start mozillareality/jenkins-war
 ```
