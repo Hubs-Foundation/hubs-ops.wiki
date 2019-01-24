@@ -9,7 +9,8 @@ apt install python3-pip
 pip3 install boto3
 pip3 install termcolor
 
-# Update the token in this file with a habitat builder token from https://bldr.habitat.sh/#/profile
+# Update the token in this file with a habitat builder token 
+# from https://bldr.habitat.sh/#/profile
 vim /hab/cache/keys/mozillareality-github.token
 
 cd /hab/pkgs/mozillareality/jenkins-war/<path>
