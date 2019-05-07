@@ -2,7 +2,7 @@
 # as root:
 
 # for now, you need to run habitat 0.59 due to a regression in switches
-curl -L "https://api.bintray.com/content/habitat/stable/linux/x86_64/hab-0.59.0-20180712155441-x86_64-linux.tar.gz?bt_package=hab-x86_64-linux" | tar xv
+curl -L "https://api.bintray.com/content/habitat/stable/linux/x86_64/hab-0.59.0-20180712155441-x86_64-linux.tar.gz?bt_package=hab-x86_64-linux" | tar xvz ; mv hab-0.59.0-20180712155441-x86_64-linux/hab /usr/bin
 
 /usr/bin/hab svc load mozillareality/jenkins-war --strategy at-once --url https://bldr.habitat.sh --channel stable
 
