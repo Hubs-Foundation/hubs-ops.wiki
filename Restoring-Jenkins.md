@@ -19,7 +19,7 @@ mkdir -p /var/lib/jenkins
 
 # Get <bucket> and <latest-backup> from the AWS S3 management console
 python3 bin/backup-s3 --bucket <bucket> --bucket-region us-west-1 \
-  --bucket-prefix ci/jenkins-backups restore <latest-backup>
+  --bucket-prefix ci/jenkins-backups restore <latest-backup-with-no__jenkings-backup.tar.gz extension>
 
 hab svc stop mozillareality/jenkins-war
 
