@@ -6,7 +6,7 @@ curl -L "https://api.bintray.com/content/habitat/stable/linux/x86_64/hab-0.59.0-
 /usr/bin/hab svc unload mozillareality/jenkins-war
 /usr/bin/hab svc load mozillareality/jenkins-war --strategy at-once --url https://bldr.habitat.sh --channel stable
 
-apt install python3-pip 
+apt install python3-pip nodejs
 pip3 install boto3
 pip3 install termcolor
 
