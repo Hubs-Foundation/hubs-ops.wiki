@@ -29,6 +29,8 @@ chown -R hab:hab /hab/svc/jenkins-war/data
 
 mkdir -p /hab/svc/hubs/var
 mkdir -p /hab/svc/spoke/var
+chown hab:hab /hab/svc/hubs/var
+chown hab:hab /hab/svc/spoke/var
 
 hab svc start mozillareality/jenkins-war
 ```
