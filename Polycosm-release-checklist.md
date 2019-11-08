@@ -1,0 +1,17 @@
+- Did we confirm that:
+  - With the homepage loaded, and with a session sitting idle, after 20 minutes the database is no longer lively?
+  - There are no new impacting periodic tasks in reticulum that hit the database or AWS that could bloat RDS costs:
+    - Cache warmers
+    - Cron jobs
+    - Health checks
+- Are there any new CSP rules? If so, we'll either need to revert them, or introduce a CSP migration strategy.
+- Do we need to update the lambdas?
+- Do the changes uniquely impact instances with:
+  - External DNS + manually managed ACM cert
+  - An ALB (vs DNS round robin)
+  - Personal KMS keys
+- Are there any potential issues that impact transitioning from app + stream clusters to app-only, or vice versa?
+- Did anything change that could impact setups using Cloudflare workers?
+- Did anything change that could impact setups which imported avatars/scenes from prior versions at hubs.mozilla.com?
+- Are there new configs for any of the services? Have they been added to the relevant ita schemas, with proper defaults?
+- Are there any new app configs for any of the clients? Have they been added to the relevant schemas, and have defaults in the out-of-the-box repo that align with what we want for existing instances?
