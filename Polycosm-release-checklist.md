@@ -1,9 +1,11 @@
 - Did we confirm that:
-  - With the homepage loaded, and with a session sitting idle, after 20 minutes the database is no longer lively?
+  - With the homepage loaded, and with a session sitting idle, after 20 minutes the database is no longer lively (and we've disconnected the client)?
   - There are no new impacting periodic tasks in reticulum that hit the database or AWS that could bloat RDS costs:
     - Cache warmers
     - Cron jobs
     - Health checks
+  - There are new new periodic `setInterval`s that will keep the database lively
+  - There are no new pages which have open websocket connections that could keep the database lively
 - Are there any new CSP rules? If so, we'll either need to revert them, or introduce a CSP migration strategy.
 - Do we need to update the lambdas?
 - Do the changes uniquely impact instances with:
