@@ -18,3 +18,5 @@
 - Are there new configs for any of the services? Have they been added to the relevant ita schemas, with proper defaults?
 - Are there any new app configs for any of the clients? Have they been added to the relevant schemas, and have defaults in the out-of-the-box repo that align with what we want for existing instances?
 - For client updates, are there changes to the consumption of reticulum APIs, that may impact hosted instances on older versions?
+- Create a fresh stack on unstable and make sure it initailizes, and read the log to confirm migration worked, etc.
+- Grab the log from an existing stack at upgrade time to make sure it worked
