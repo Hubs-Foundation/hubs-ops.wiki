@@ -14,6 +14,10 @@ pip3 install termcolor
 # from https://bldr.habitat.sh/#/profile
 vim /hab/cache/keys/mozillareality-github.token
 
+# Update the token in this file with a reticulum builder token
+# from https://bldr.reticulum.io
+vim /hab/cache/keys/mozillareality-reticulum.token
+
 cd /hab/pkgs/mozillareality/jenkins-war/<path>
 mkdir -p /var/lib/jenkins
 
