@@ -6,7 +6,7 @@
     - Health checks
   - There are no new periodic `setInterval`s that will keep the database lively
   - There are no new pages which have open websocket connections that could keep the database lively
-- Are there any new CSP rules? If so, we'll either need to revert them, or introduce a CSP migration strategy.
+- Are there any new CSP rules? If so, need to make sure they are generated properly by reticulum.
 - Do we need to update the lambdas?
 - Do the changes uniquely impact instances with:
   - External DNS + manually managed ACM cert
