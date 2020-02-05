@@ -13,7 +13,6 @@ pip3 install termcolor
 # Update the token in these files with a habitat builder token for habitat builder + reticulum builder
 # from https://bldr.habitat.sh/#/profile
 vim /hab/cache/keys/mozillareality-github.token
-vim /hab/cache/keys/mozillareality-reticulum.token
 
 # Update the token in this file with a reticulum builder token
 # from https://bldr.reticulum.io
