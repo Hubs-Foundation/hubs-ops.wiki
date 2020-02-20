@@ -7,7 +7,7 @@
   - There are no new periodic `setInterval`s that will keep the database lively
   - There are no new pages which have open websocket connections that could keep the database lively
 - Are there any new CSP rules? If so, need to make sure they are generated properly by reticulum.
-- Do we need to update the lambdas?
+- Are any reticulum changes backwards compatible with legacy clients? We should strive to ensure this given it will impact forks otherwise.
 - Do the changes uniquely impact instances with:
   - External DNS + manually managed ACM cert
   - An ALB (vs DNS round robin)
