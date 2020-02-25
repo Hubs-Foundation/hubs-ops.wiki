@@ -10,12 +10,10 @@ apt install python3-pip nodejs docker.io
 pip3 install boto3
 pip3 install termcolor
 
-# Update the token in these files with a habitat builder token for habitat builder + reticulum builder
-# from https://bldr.habitat.sh/#/profile
+# Update the token in thisfiles with a habitat builder token for habitat builder. Can be found in Hubs Ops 1password vault.
 vim /hab/cache/keys/mozillareality-github.token
 
-# Update the token in this file with a reticulum builder token
-# from https://bldr.reticulum.io
+# Update the token in this file with a reticulum biome builder token.  Can be found in Hubs Ops 1password vault.
 vim /hab/cache/keys/mozillareality-reticulum.token
 
 cd /hab/pkgs/mozillareality/jenkins-war/<path>
