@@ -4,7 +4,7 @@ Postgrest is required to use some of the features of the Hubs admin console. Use
 2. Create the `reticulum.conf` config file below.
 3. Copy the jwk file from the hubs-ops repo.  
   `cp <hubs-ops-repo-path>/ansible/roles/postgrest/files/jwk.json.local reticulum-jwk.json`
-4. Run postgrest with the config file.
+4. Run postgrest with the config file.  
   `./postgrest reticulum.conf`
 
 Your local reticulum server should now proxy postgrest requests from the admin console to this postgrest server.
