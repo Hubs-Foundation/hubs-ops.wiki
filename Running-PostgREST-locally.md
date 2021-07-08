@@ -3,7 +3,7 @@ Postgrest is required to use some of the features of the Hubs admin console. Use
 1. Install PostgREST (https://github.com/PostgREST/postgrest/releases)
 2. Create a `jwk` in an `iex` session on your local reticulum, 
 ```
-jwk = Application.get_env(:ret, Ret.PermsToken)[:perms_key] |> JOSE.JWK.from_pem() JOSE.JWK.to_file("/path/to/reticulum/reticulum-jwk.json", jwk)
+jwk = Application.get_env(:ret, Ret.PermsToken)[:perms_key] |> JOSE.JWK.from_pem(); JOSE.JWK.to_file("/path/to/reticulum/reticulum-jwk.json", jwk)
 ```
 or copy it from the hubs-ops repo: 
 ```
